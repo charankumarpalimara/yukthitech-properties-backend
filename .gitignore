@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+config/sherlaproperties.json
+.DS_Store
+*.log

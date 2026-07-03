@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 220" width="1920" height="220" role="img" aria-label="Find Your Dream Home">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e3a5f"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="220" fill="url(#bg1)"/>
+  <path fill="#ffffff" fill-opacity="0.05" d="M0 120 Q480 60 960 120 T1920 120 L1920 220 L0 220 Z"/>
+  <text x="80" y="98" fill="#f8fafc" font-family="system-ui,-apple-system,sans-serif" font-size="42" font-weight="700">Find Your Dream Home</text>
+  <text x="80" y="142" fill="#fcd34d" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="500">Trusted Property Listings - Sherla Properties</text>
+  <circle cx="1780" cy="110" r="48" fill="#f59e0b" fill-opacity="0.15" stroke="#fbbf24" stroke-width="3"/>
+  <path fill="#fbbf24" d="M1762 118 L1780 92 L1798 118 L1780 112 Z M1768 118 h24 v28 h-24z"/>
+</svg>
